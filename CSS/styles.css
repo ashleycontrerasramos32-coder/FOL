@@ -1,0 +1,204 @@
+/* =======================
+   RESET GENERAL
+======================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =======================
+   BODY
+======================= */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #f5f7fa; /* blanco grisáceo */
+  color: #1e293b; /* azul oscuro */
+  line-height: 1.6;
+}
+
+/* =======================
+   HEADER
+======================= */
+header {
+  background: #ffffff;
+  border-bottom: 3px solid #2563eb; /* azul */
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #2563eb;
+  font-weight: 700;
+}
+
+/* =======================
+   NAV
+======================= */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: #1e293b;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: #e0e7ff;
+}
+
+nav a.active {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+/* =======================
+   MAIN
+======================= */
+main {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* =======================
+   SECTIONS / ARTICLES
+======================= */
+section, article {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* =======================
+   TEXTOS
+======================= */
+h2 {
+  color: #2563eb;
+  margin-bottom: 12px;
+}
+
+h3 {
+  color: #1e40af;
+  margin-bottom: 8px;
+}
+
+p {
+  margin-bottom: 12px;
+}
+
+/* =======================
+   LISTAS
+======================= */
+ul, ol {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+/* =======================
+   IMÁGENES
+======================= */
+img {
+  max-width: 100%;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+
+/* =======================
+   FORMULARIOS
+======================= */
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 4px;
+  margin-top: 12px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  font-family: inherit;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* =======================
+   BOTONES
+======================= */
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+/* =======================
+   CATÁLOGO (ZAPATILLAS)
+======================= */
+.producto {
+  border: 1px solid #e5e7eb;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.producto p {
+  font-size: 0.95rem;
+}
+
+/* =======================
+   FOOTER
+======================= */
+footer {
+  background: #1e293b;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+
+/* =======================
+   RESPONSIVE
+======================= */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  nav ul {
+    gap: 10px;
+  }
+}
+
+

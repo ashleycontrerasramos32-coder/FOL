@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Kontaktua | FlowShop</title>
+  <link rel="stylesheet" href="../CSS/styles.css">
+</head>
+
+<body>
+<header>
+  <h1>Gure kontaktua</h1>
+  <nav>
+    <ul>
+      <li><a href="../index.html">Hasiera</a></li>
+      <li><a href="historia.html">Historioa</a></li>
+      <li><a href="catalogo.html">Katalogoa</a></li>
+      <li><a href="contratos.html">Kontratua</a></li>
+      <li><a href="nominas.html">Nomina</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="kontaktua.html" class="active">Kontaktua</a></li>
+      <li><a href="encuesta.html">Inkesta</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<section>
+  <p>
+    Gurekin lan egin nahi baduzu edo zure curriculuma bidali nahi badiguzu,
+    bete formulario hau.
+  </p>
+
+  <form>
+    <label for="nombre">Izena eta abizena</label>
+    <input type="text" id="nombre" required>
+
+    <label for="email">Posta elektronikoa</label>
+    <input type="email" id="email" required>
+
+    <label for="cv">Curriculuma erantsi (PDF)</label>
+    <input type="file" id="cv" accept=".pdf">
+
+    <label for="mensaje">Mezua</label>
+    <textarea id="mensaje" rows="5"></textarea>
+
+    <button type="submit">Bidali</button>
+  </form>
+</section>
+</main>
+
+<footer>
+  <p>&copy; 2025 FlowShop</p>
+</footer>
+</body>
+</html>
